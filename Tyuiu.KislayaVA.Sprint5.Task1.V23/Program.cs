@@ -1,5 +1,7 @@
 ﻿using Tyuiu.KislayaVA.Sprint5.Task1.V23.Lib;
 
+// Работает без неймспейса
+
 Console.Title = "Спринт #5| Выполнила: Кислая В. А. | РППб25-1 ";
 Console.WriteLine("***************************************************************************");
 Console.WriteLine("* Спринт #5                                                               *");
@@ -18,7 +20,7 @@ Console.WriteLine("*************************************************************
 DataService ds = new DataService();
 int x = -5;
 int y = 5;
-Console.WriteLine("* Диапазон = [" + x + "; " + y + "]");
+Console.WriteLine(" Диапазон от -5 до 5. Шаг 1. Функция");
 
 Console.WriteLine("***************************************************************************");
 Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
@@ -26,11 +28,13 @@ Console.WriteLine("*************************************************************
 
 string res = ds.SaveToFileTextData(x, y);
 StreamReader sr = new StreamReader(res);
-Console.WriteLine("Файл: " + res);
-Console.WriteLine();
+Console.WriteLine("Файл находится по следующему пути " + res);
+Console.WriteLine(" Значения функции: ");
 string line = sr.ReadLine();
 while (line != null)
 {
     Console.WriteLine(line);
     line = sr.ReadLine();
 }
+
+// Результат выводится, все хорошо

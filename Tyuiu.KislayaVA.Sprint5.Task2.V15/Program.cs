@@ -45,5 +45,5 @@
 
             string res = ds.SaveToFileTextData(mtrx);
 
-            Console.WriteLine(res);
+            Console.WriteLine("Файл сохранен по следующему пути: " + res);
             Console.ReadKey();

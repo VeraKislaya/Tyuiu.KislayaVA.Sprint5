@@ -5,16 +5,18 @@ namespace Tyuiu.KislayaVA.Sprint5.Task3.V4.Lib
     {
         public string SaveToFileTextData(int x)
         {
-            double y = Math.Round(Math.Log((x + 1d) / (x + 2d)), 3);
+            double f = Math.Round(Math.Log((x + 1d) / (x + 2d)), 3);
 
-            string filePath = $@"{Path.GetTempPath()}OutPutFileTask3.bin";
+            string ress = f.ToString();
 
-            using (BinaryWriter writer = new BinaryWriter(File.Open(filePath, FileMode.OpenOrCreate)))
+            string path = Path.Combine(Path.GetTempPath(), "OutPutFileTask3.txt");
+
+            using (BinaryWriter writer = new BinaryWriter(File.Open(path, FileMode.OpenOrCreate)))
             {
-                writer.Write(BitConverter.GetBytes(y));
+                writer.Write(BitConverter.GetBytes(f));
             }
 
-            return filePath;
+            return ress;
         }
     }
 }

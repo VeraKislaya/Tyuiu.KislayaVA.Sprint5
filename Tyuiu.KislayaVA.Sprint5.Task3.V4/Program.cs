@@ -22,12 +22,14 @@ namespace Tyuiu.KislayaVA.Sprint5.Task3.V4
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                        *");
             Console.WriteLine("***************************************************************************");
-            Console.WriteLine("Введите x: ");
-            int x = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine(" X = 3");
+            int x = 3;
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
             Console.WriteLine("***************************************************************************");
+            Console.WriteLine("Значение выражения:");
             Console.WriteLine(ds.SaveToFileTextData(x));
+            Console.WriteLine("Файл сохранен на пути:");
             Console.ReadKey();
         }
     }

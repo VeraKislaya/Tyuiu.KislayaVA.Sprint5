@@ -10,6 +10,8 @@ namespace Tyuiu.KislayaVA.Sprint5.Task2.V15.Lib
             int rows = matrix.GetLength(0);
             int columns = matrix.GetLength(1);
 
+
+
             using (StreamWriter writer = new StreamWriter(path))
             {
                 for (int i = 0; i < rows; i++)
@@ -18,6 +20,7 @@ namespace Tyuiu.KislayaVA.Sprint5.Task2.V15.Lib
                     for (int j = 0; j < columns; j++)
                     {
                         rowValues[j] = (matrix[i, j] % 2 != 0 ? 0 : matrix[i, j]).ToString();
+                        Console.WriteLine(rowValues[j]);
                     }
                     writer.Write(string.Join(";", rowValues));
                     if (i < rows - 1)

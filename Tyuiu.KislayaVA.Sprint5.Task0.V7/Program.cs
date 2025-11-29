@@ -1,5 +1,7 @@
 ﻿using Tyuiu.KislayaVA.Sprint5.Task0.V7.Lib;
 
+// Работает без неймспейса
+
 Console.Title = "Спринт #5 | Выполнила: Кислая В. А. | РППб25-1 ";
 Console.WriteLine("************************************************************************");
 Console.WriteLine("* Спринт #5                                                            *");
@@ -18,3 +20,5 @@ Console.WriteLine("*************************************************************
 
 Console.WriteLine(new DataService().SaveToFileTextData(4));
 Console.ReadKey();
+
+// Файл сохраняется, выводится значение в консоль
