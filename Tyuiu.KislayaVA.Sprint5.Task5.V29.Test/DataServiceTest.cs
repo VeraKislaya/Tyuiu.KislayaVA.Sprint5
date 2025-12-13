@@ -15,5 +15,27 @@ namespace Tyuiu.KislayaVA.Sprint5.Task5.V29.Test
             bool wait = true;
             Assert.AreEqual(wait, fileExists);
         }
+        [TestMethod]
+        public void TestMethod2() 
+        {
+            DataService ds = new DataService();
+            string testFile = "test.txt";
+            File.WriteAllLines(testFile, new[]
+            {
+            "99.5",
+            "15",
+            "9",
+            "10.0",
+            "25.3",
+            "14",
+            "10"
+        });
+
+            var result = ds.LoadFromDataFile(testFile);
+
+            Assert.AreEqual(result, 10);
+
+            File.Delete(testFile);
+        }
     }
 }
